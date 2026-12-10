@@ -3,6 +3,7 @@
 Graphic designer in Cairo. I design menus, social posts and print for cafés and restaurants, and I build simple static sites.
 
 **Portfolio:** https://mahmoud-portfolio.surge.sh
+**Store:** https://kanzawy.surge.sh
 **Canva:** https://www.canva.com/design/DAHdTgQyEm8/0kUnpaBCY207A-GmL3E_pg/view
 
 What I make:
